@@ -1,0 +1,13 @@
+{
+  "name": "tree-structure-viewer",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Visualiza estrutura de diretórios como uma árvore",
+  "main": "app/tree.js",
+  "scripts": {
+    "start": "node app/tree.js"
+  },
+  "keywords": ["tree", "estrutura", "arquivos", "nodejs"],
+  "author": "Jhonatas Medeiros de melo",
+  "license": "MIT"
+}
